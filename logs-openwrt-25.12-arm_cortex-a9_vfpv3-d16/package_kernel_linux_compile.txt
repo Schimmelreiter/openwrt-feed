@@ -38,8 +38,8 @@ rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/mvebu/cortexa9/packages/kmod-usb-serial-cypress-m8-6.12.112-r1.apk'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-serial-cypress-m8/lib/modules/6.12.112/cypress_m8.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/mvebu/cortexa9/packages/kmod-usb-serial-keyspan-6.12.112-r1.apk'
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-serial-keyspan/lib/modules/6.12.112/keyspan.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-serial-keyspan/lib/modules/6.12.112/ezusb.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-serial-keyspan/lib/modules/6.12.112/keyspan.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/mvebu/cortexa9/packages/kmod-usb-serial-option-6.12.112-r1.apk'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-serial-option/lib/modules/6.12.112/option.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/mvebu/cortexa9/packages/kmod-usb-serial-qualcomm-6.12.112-r1.apk'
@@ -49,16 +49,16 @@ rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/mvebu/cortexa9/packages/kmod-usb-storage-6.12.112-r1.apk'
 NOTICE: module '/home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/linux-6.12.112/drivers/usb/storage/usb-storage.ko' is built-in.
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/mvebu/cortexa9/packages/kmod-usb-storage-extras-6.12.112-r1.apk'
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-storage-extras/lib/modules/6.12.112/ums-cypress.ko: relocatable
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-storage-extras/lib/modules/6.12.112/ums-jumpshot.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-storage-extras/lib/modules/6.12.112/ums-freecom.ko: relocatable
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-storage-extras/lib/modules/6.12.112/ums-datafab.ko: relocatable
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-storage-extras/lib/modules/6.12.112/ums-karma.ko: relocatable
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-storage-extras/lib/modules/6.12.112/ums-usbat.ko: relocatable
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-storage-extras/lib/modules/6.12.112/ums-sddr55.ko: relocatable
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-storage-extras/lib/modules/6.12.112/ums-isd200.ko: relocatable
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-storage-extras/lib/modules/6.12.112/ums-sddr09.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-storage-extras/lib/modules/6.12.112/ums-alauda.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-storage-extras/lib/modules/6.12.112/ums-usbat.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-storage-extras/lib/modules/6.12.112/ums-sddr09.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-storage-extras/lib/modules/6.12.112/ums-cypress.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-storage-extras/lib/modules/6.12.112/ums-isd200.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-storage-extras/lib/modules/6.12.112/ums-karma.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-storage-extras/lib/modules/6.12.112/ums-datafab.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-storage-extras/lib/modules/6.12.112/ums-sddr55.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-storage-extras/lib/modules/6.12.112/ums-jumpshot.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/mvebu/cortexa9/packages/kmod-usb-storage-uas-6.12.112-r1.apk'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-usb-storage-uas/lib/modules/6.12.112/uas.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/mvebu/cortexa9/packages/kmod-usb-atm-6.12.112-r1.apk'
@@ -153,15 +153,15 @@ rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/mvebu/cortexa9/packages/kmod-video-core-6.12.112-r1.apk'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-video-core/lib/modules/6.12.112/videodev.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/mvebu/cortexa9/packages/kmod-video-videobuf2-6.12.112-r1.apk'
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-video-videobuf2/lib/modules/6.12.112/videobuf2-vmalloc.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-video-videobuf2/lib/modules/6.12.112/videobuf2-common.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-video-videobuf2/lib/modules/6.12.112/videobuf2-memops.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-video-videobuf2/lib/modules/6.12.112/videobuf2-v4l2.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-video-videobuf2/lib/modules/6.12.112/videobuf2-vmalloc.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/mvebu/cortexa9/packages/kmod-video-pwc-6.12.112-r1.apk'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-video-pwc/lib/modules/6.12.112/pwc.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/mvebu/cortexa9/packages/kmod-video-uvc-6.12.112-r1.apk'
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-video-uvc/lib/modules/6.12.112/uvcvideo.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-video-uvc/lib/modules/6.12.112/uvc.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-video-uvc/lib/modules/6.12.112/uvcvideo.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/mvebu/cortexa9/packages/kmod-video-gspca-core-6.12.112-r1.apk'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-video-gspca-core/lib/modules/6.12.112/gspca_main.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/mvebu/cortexa9/packages/kmod-video-gspca-conex-6.12.112-r1.apk'
@@ -241,8 +241,8 @@ rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/mvebu/cortexa9/packages/kmod-video-tw686x-6.12.112-r1.apk'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-video-tw686x/lib/modules/6.12.112/tw686x.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/mvebu/cortexa9/packages/kmod-vhost-6.12.112-r1.apk'
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-vhost/lib/modules/6.12.112/vhost_iotlb.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-vhost/lib/modules/6.12.112/vhost.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-vhost/lib/modules/6.12.112/vhost_iotlb.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/mvebu/cortexa9/packages/kmod-vhost-net-6.12.112-r1.apk'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-arm_cortex-a9+vfpv3-d16_musl_eabi/linux-mvebu_cortexa9/packages/ipkg-arm_cortex-a9_vfpv3-d16/kmod-vhost-net/lib/modules/6.12.112/vhost_net.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/mvebu/cortexa9/packages/kmod-vsock-6.12.112-r1.apk'
@@ -397,4 +397,4 @@ WARNING: kmod-sound-hda-codec-ca0132 is not available in the kernel config - gen
 WARNING: kmod-sound-hda-codec-conexant is not available in the kernel config - generating empty package
 WARNING: kmod-sound-hda-codec-via is not available in the kernel config - generating empty package
 WARNING: kmod-sound-hda-codec-hdmi is not available in the kernel config - generating empty package
-time: package/kernel/linux/compile#115.40#213.23#292.16
+time: package/kernel/linux/compile#125.12#256.14#339.11

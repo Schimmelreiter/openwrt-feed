@@ -132,7 +132,7 @@ jobs:
         working-directory: sdk
         run: |
           ret=0
-          for p in llmnrd lltd wsdd2 samba36 luci-app-samba; do
+          for p in llmnrd lltd wsdd2 samba36 luci-app-samba mwan3 luci-app-mwan3; do
             echo "::group::$p"
             make -j"$(nproc)" BUILD_LOG=1 IGNORE_ERRORS=1 CONFIG_AUTOREMOVE=y "package/$p/compile" || ret=1
             echo "::endgroup::"

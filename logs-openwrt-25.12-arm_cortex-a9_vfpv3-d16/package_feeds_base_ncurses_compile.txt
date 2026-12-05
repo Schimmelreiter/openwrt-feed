@@ -1,1 +1,1 @@
-time: package/feeds/base/ncurses/compile#0.47#1.00#1.44
+time: package/feeds/base/ncurses/compile#0.43#0.97#1.35

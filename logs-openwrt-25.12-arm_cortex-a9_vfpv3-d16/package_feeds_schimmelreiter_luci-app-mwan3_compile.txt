@@ -88,4 +88,4 @@ Input size: 8.28KiB  Output size: 6.127KiB  Compression ratio: 26.01%
 
 -----------------------------------
 CSSTidy 1.3 by Florian Schmitz 2005, 2006
-time: package/feeds/schimmelreiter/luci-app-mwan3/compile#0.55#1.50#1.76
+time: package/feeds/schimmelreiter/luci-app-mwan3/compile#0.53#1.32#1.57

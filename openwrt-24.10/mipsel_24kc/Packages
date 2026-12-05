@@ -7,8 +7,8 @@ URL: https://github.com/Schimmelreiter/llmnrd
 Architecture: mipsel_24kc
 Installed-Size: 143360
 Filename: llmnrd_0.7-r2_mipsel_24kc.ipk
-Size: 14001
-SHA256sum: 3d2173d76e552fe1475ad6f8c1dfe57cdefd217594a33ab5ea4107dd9351b5b0
+Size: 14007
+SHA256sum: e32e39f274fde7bf8f2eb8a7c7b4974138e0b7508fc6b02cfc7a55b7458c0f65
 Description:  llmnrd answers Link-Local Multicast Name Resolution (RFC 4795) queries,
  so Windows clients can resolve this device's host name on the local
  network without a DNS entry. IPv4 and IPv6 are supported.
@@ -22,8 +22,8 @@ URL: https://github.com/Schimmelreiter/lltd
 Architecture: mipsel_24kc
 Installed-Size: 81920
 Filename: lltd_1.0.0-r4_mipsel_24kc.ipk
-Size: 19925
-SHA256sum: 7d20181cef58047d21ecb5d0bcddb0f10c24538ec5014f02c36c3e937ae8cc5f
+Size: 19930
+SHA256sum: 46fcbeba623b91151979879cf3a896301371b317838f66a6d69f894c86c3f06c
 Description:  Responder for the Link Layer Topology Discovery protocol (MS-LLTD):
  the device appears in the Windows network map with name, address,
  medium, speed and icon, and takes part in topology tests. Handles
@@ -38,45 +38,45 @@ URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 163840
 Filename: luci-app-mwan3_26.999.3.6.12-r2_all.ipk
-Size: 36016
-SHA256sum: af5d20022f36f646e3ced7d5bf72255b6f4ab5eaf17d0246294751d86fc19f6b
+Size: 36013
+SHA256sum: ae8b6d6811d1984775acf0569a2cda75a4fd5aa1b3383f2f3ad11f28fc553aeb
 Description:  LuCI support for the MWAN3 MultiWAN Manager
 
 Package: luci-app-samba
-Version: 26.338.67293~3d76f87
+Version: 26.339.41377~5748c3e
 Depends: libc, luci-compat, samba36-server, luci-lua-runtime
 License: Apache-2.0
 Section: luci
 URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 20480
-Filename: luci-app-samba_26.338.67293~3d76f87_all.ipk
-Size: 3328
-SHA256sum: 7192a72139e93386cbd562e547b8a0eb8a5926ac0198e5cbab42039cbc92651e
+Filename: luci-app-samba_26.339.41377~5748c3e_all.ipk
+Size: 3334
+SHA256sum: 77d4373a7a9228d8dc3bb564feafef7a94366bf8d07f7bc66fce413a008320a4
 Description:  Network Shares - Samba SMB/CIFS module
 
 Package: luci-i18n-mwan3-de
-Version: 26.338.67293~3d76f87
+Version: 26.339.41377~5748c3e
 Depends: libc, luci-app-mwan3
 License: GPL-2.0
 Section: luci
 Architecture: all
 Installed-Size: 20480
-Filename: luci-i18n-mwan3-de_26.338.67293~3d76f87_all.ipk
+Filename: luci-i18n-mwan3-de_26.339.41377~5748c3e_all.ipk
 Size: 5596
-SHA256sum: a82efc16dbb1694e0a578031bebf2d741171c852ea9994c543dbf97f8b696ea2
+SHA256sum: 447a36e99c03710c64923660c814bfd491f5916cf151425d98e1fcab9a3fd399
 Description:  Translation for luci-app-mwan3 - Deutsch (German)
 
 Package: luci-i18n-samba-de
-Version: 26.338.67293~3d76f87
+Version: 26.339.41377~5748c3e
 Depends: libc, luci-app-samba
 License: Apache-2.0
 Section: luci
 Architecture: all
 Installed-Size: 10240
-Filename: luci-i18n-samba-de_26.338.67293~3d76f87_all.ipk
-Size: 2353
-SHA256sum: b879cc4ff6da59bc6783c8dcc321b73a6be5dc9edb1fe07f9d3e9eded4a765d9
+Filename: luci-i18n-samba-de_26.339.41377~5748c3e_all.ipk
+Size: 2355
+SHA256sum: 32bd685be56ec475f0674e9d314d65ae357461c367c840a7a01aa1242ae4c01a
 Description:  Translation for luci-app-samba - Deutsch (German)
 
 Package: mwan3
@@ -87,8 +87,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 430080
 Filename: mwan3_3.6.12-r2_mipsel_24kc.ipk
-Size: 84505
-SHA256sum: 0c9714596529125a7bbd21f102ac3b36a1460634df36a918d568e6255064ea5c
+Size: 84488
+SHA256sum: d188c477c531b2c685f8e8c897f300977d650718d61b2e3c32f95ac7f538e212
 Description:  Hotplug script which makes configuration of multiple WAN interfaces simple
  and manageable. With loadbalancing/failover support for up to 250 wan
  interfaces, connection tracking and an easy to manage traffic ruleset.
@@ -105,8 +105,8 @@ CPE-ID: cpe:/a:samba:samba
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: samba36-hotplug_3.6.25-r15_mipsel_24kc.ipk
-Size: 1436
-SHA256sum: c2c4be4e0f2ba8087edf9b43833e4b50ba5cc9d2033de1a7b5f2abaf44ea8a25
+Size: 1434
+SHA256sum: e819e9b7eea5c1426c38fadb652b5d687fae2e1f23fa7abadbb180e8986a5c16
 Description:  Samba 3.6 SMB/CIFS hotplug script for auto sharing
 
 Package: samba36-server
@@ -119,8 +119,8 @@ CPE-ID: cpe:/a:samba:samba
 Architecture: mipsel_24kc
 Installed-Size: 1423360
 Filename: samba36-server_3.6.25-r15_mipsel_24kc.ipk
-Size: 777735
-SHA256sum: 1f5286a6bee13efd3cb69b371738d434b7ff00ec75d9c1f6a3af23ceaa9996be
+Size: 779304
+SHA256sum: 674a2a4ea346382159111897d011f7efe01b9757c1e8f26b84289ceaae500566
 Description:  The Samba software suite is a collection of programs that implements the
  SMB protocol for UNIX systems, allowing you to serve files and printers to
  Windows, NT, OS/2 and DOS clients. This protocol is sometimes also referred
@@ -135,8 +135,8 @@ URL: https://github.com/Netgear/wsdd2
 Architecture: mipsel_24kc
 Installed-Size: 81920
 Filename: wsdd2_2023.12.21~b676d8ac-r10_mipsel_24kc.ipk
-Size: 17428
-SHA256sum: 630efe93696a0bc24f7cf3242d9c770a04d2cef4226c7eb69dc3832a20103fe5
+Size: 17426
+SHA256sum: 1e1abc65e0eff12227ee3db2c41fe99ba09c5e4c46e8e9ed3071f29217808e7b
 Description:  Web Services for Devices or Web Services on Devices (WSD),
  is a Microsoft API to simplify programming connections to web service
  enabled devices, such as printers, scanners and file shares.

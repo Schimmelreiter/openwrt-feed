@@ -105,4 +105,4 @@ removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/packages/mipsel_24k
 Packaged contents of /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-base/ipkg-all/luci-i18n-base-zh-cn into /home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/packages/mipsel_24kc/luci/luci-i18n-base-zh-cn_26.205.85413~cac97ed_all.ipk
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/packages/mipsel_24kc/luci/luci-i18n-base-zh-tw_26.205.85413~cac97ed_all.ipk'
 Packaged contents of /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-base/ipkg-all/luci-i18n-base-zh-tw into /home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/packages/mipsel_24kc/luci/luci-i18n-base-zh-tw_26.205.85413~cac97ed_all.ipk
-time: package/feeds/luci/luci-base/compile#6.85#9.31#13.89
+time: package/feeds/luci/luci-base/compile#5.33#6.88#10.50

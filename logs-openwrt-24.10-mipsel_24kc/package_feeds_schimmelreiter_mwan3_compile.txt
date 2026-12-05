@@ -1,1 +1,1 @@
-time: package/feeds/schimmelreiter/mwan3/compile#0.17#0.30#0.35
+time: package/feeds/schimmelreiter/mwan3/compile#0.15#0.23#0.28

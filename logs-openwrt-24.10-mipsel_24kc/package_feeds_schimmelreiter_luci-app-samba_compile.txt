@@ -1,3 +1,3 @@
-Packaged contents of /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-app-samba/ipkg-all/luci-app-samba into /home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/packages/mipsel_24kc/schimmelreiter/luci-app-samba_26.338.67293~3d76f87_all.ipk
-Packaged contents of /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-app-samba/ipkg-all/luci-i18n-samba-de into /home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/packages/mipsel_24kc/schimmelreiter/luci-i18n-samba-de_26.338.67293~3d76f87_all.ipk
-time: package/feeds/schimmelreiter/luci-app-samba/compile#0.45#0.80#1.02
+Packaged contents of /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-app-samba/ipkg-all/luci-app-samba into /home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/packages/mipsel_24kc/schimmelreiter/luci-app-samba_26.339.41377~5748c3e_all.ipk
+Packaged contents of /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-app-samba/ipkg-all/luci-i18n-samba-de into /home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/packages/mipsel_24kc/schimmelreiter/luci-i18n-samba-de_26.339.41377~5748c3e_all.ipk
+time: package/feeds/schimmelreiter/luci-app-samba/compile#0.36#0.64#0.82

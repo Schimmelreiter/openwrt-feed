@@ -46,4 +46,4 @@ mipsel-openwrt-linux-musl-gcc  -Os -pipe -mno-branch-likely -mips32r2 -mtune=24k
 make[3]: Leaving directory '/home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/lltd-1.0.0'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/lltd-1.0.0/ipkg-mipsel_24kc/lltd/usr/sbin/lltd: executable
 Packaged contents of /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/lltd-1.0.0/ipkg-mipsel_24kc/lltd into /home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/packages/mipsel_24kc/schimmelreiter/lltd_1.0.0-r4_mipsel_24kc.ipk
-time: package/feeds/schimmelreiter/lltd/compile#1.25#0.85#3.03
+time: package/feeds/schimmelreiter/lltd/compile#1.00#0.68#3.17

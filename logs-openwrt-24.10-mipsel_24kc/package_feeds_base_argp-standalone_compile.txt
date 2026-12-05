@@ -1,2 +1,2 @@
 Makefile:62: WARNING: skipping argp-standalone -- package has no install section
-time: package/feeds/base/argp-standalone/compile#0.46#0.55#1.02
+time: package/feeds/base/argp-standalone/compile#0.35#0.44#0.82

@@ -19,6 +19,7 @@ GitHub Actions with the official OpenWrt SDK containers
 | OpenWrt | Architecture | Package format | Devices |
 |---|---|---|---|
 | 25.12 | `arm_cortex-a9_vfpv3-d16` | apk | Linksys WRT1900ACS (mvebu) |
+| 25.12 | `mipsel_24kc` | apk | Cudy AP1300 (ramips mt7621) |
 | 24.10 | `mipsel_24kc` | ipk | Cudy AP1300 (ramips mt7621) |
 
 More targets can be added to the matrix in the workflow.
@@ -37,7 +38,7 @@ Build logs of the last run are on the branch [`logs`](../../tree/logs).
 The branch `packages` is a complete package feed (signed index). Add it once
 per device, then install and update the packages with `apk`/`opkg` as usual.
 
-### OpenWrt 25.12 (apk, `arm_cortex-a9_vfpv3-d16`)
+### OpenWrt 25.12 (apk, `arm_cortex-a9_vfpv3-d16`; for `mipsel_24kc` replace the architecture in the URL)
 
 ```sh
 wget -O /etc/apk/keys/schimmelreiter.pem \

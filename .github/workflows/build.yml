@@ -37,6 +37,12 @@ jobs:
             ext: apk
           # Access points (Cudy AP1300, ramips mt7621)
           - arch: mipsel_24kc
+            release: openwrt-25.12
+            version: 25.12.6
+            target: ramips/mt7621
+            ext: apk
+          # Access points on 24.10 (until all are on 25.12)
+          - arch: mipsel_24kc
             release: openwrt-24.10
             version: 24.10.8
             target: ramips/mt7621

@@ -1,0 +1,91 @@
+
+Selectors: 120 | Properties: 252
+Input size: 8.28KiB  Output size: 6.127KiB  Compression ratio: 26.01%
+-----------------------------------
+
+17: Optimised color: Changed "#888888" to "#888"
+20: Optimised font-weight: Changed "normal" to "400"
+28: Optimised color: Changed "#888888" to "#888"
+32: Optimised color: Changed "#999999" to "#999"
+41: Optimised font-weight: Changed "normal" to "400"
+46: Invalid property in CSS3.0: gap
+47: Invalid property in CSS3.0: gap
+48: Optimised font-weight: Changed "normal" to "400"
+53: Invalid property in CSS3.0: grid-template-columns
+53: Invalid property in CSS3.0: gap
+54: Invalid property in CSS3.0: gap
+74: Optimised font-weight: Changed "normal" to "400"
+78: Invalid property in CSS3.0: user-select
+95: Optimised font-weight: Changed "normal" to "400"
+105: Invalid property in CSS3.0: gap
+107: Optimised color: Changed "#888888" to "#888"
+107: Invalid property in CSS3.0: transform
+116: Invalid property in CSS3.0: gap
+117: Optimised color: Changed "#888888" to "#888"
+119: Optimised color: Changed "#888888" to "#888"
+124: Optimised color: Changed "#888888" to "#888"
+127: Optimised color: Changed "#888888" to "#888"
+128: Optimised font-weight: Changed "normal" to "400"
+130: Optimised font-weight: Changed "normal" to "400"
+131: Optimised color: Changed "#888888" to "#888"
+138: Invalid property in CSS3.0: gap
+141: Invalid property in CSS3.0: gap
+144: Optimised font-weight: Changed "normal" to "400"
+159: Optimised font-weight: Changed "normal" to "400"
+173: Invalid property in CSS3.0: gap
+183: Optimised color: Changed "#cccccc" to "#CCC"
+186: Invalid property in CSS3.0: gap
+202: Invalid property in CSS3.0: gap
+202: Optimised color: Changed "#cccccc" to "#CCC"
+204: Optimised color: Changed "#cccccc" to "#CCC"
+205: Invalid property in CSS3.0: gap
+208: Invalid property in CSS3.0: gap
+
+-----------------------------------
+CSSTidy 1.3 by Florian Schmitz 2005, 2006
+
+Selectors: 120 | Properties: 252
+Input size: 8.28KiB  Output size: 6.127KiB  Compression ratio: 26.01%
+-----------------------------------
+
+17: Optimised color: Changed "#888888" to "#888"
+20: Optimised font-weight: Changed "normal" to "400"
+28: Optimised color: Changed "#888888" to "#888"
+32: Optimised color: Changed "#999999" to "#999"
+41: Optimised font-weight: Changed "normal" to "400"
+46: Invalid property in CSS3.0: gap
+47: Invalid property in CSS3.0: gap
+48: Optimised font-weight: Changed "normal" to "400"
+53: Invalid property in CSS3.0: grid-template-columns
+53: Invalid property in CSS3.0: gap
+54: Invalid property in CSS3.0: gap
+74: Optimised font-weight: Changed "normal" to "400"
+78: Invalid property in CSS3.0: user-select
+95: Optimised font-weight: Changed "normal" to "400"
+105: Invalid property in CSS3.0: gap
+107: Optimised color: Changed "#888888" to "#888"
+107: Invalid property in CSS3.0: transform
+116: Invalid property in CSS3.0: gap
+117: Optimised color: Changed "#888888" to "#888"
+119: Optimised color: Changed "#888888" to "#888"
+124: Optimised color: Changed "#888888" to "#888"
+127: Optimised color: Changed "#888888" to "#888"
+128: Optimised font-weight: Changed "normal" to "400"
+130: Optimised font-weight: Changed "normal" to "400"
+131: Optimised color: Changed "#888888" to "#888"
+138: Invalid property in CSS3.0: gap
+141: Invalid property in CSS3.0: gap
+144: Optimised font-weight: Changed "normal" to "400"
+159: Optimised font-weight: Changed "normal" to "400"
+173: Invalid property in CSS3.0: gap
+183: Optimised color: Changed "#cccccc" to "#CCC"
+186: Invalid property in CSS3.0: gap
+202: Invalid property in CSS3.0: gap
+202: Optimised color: Changed "#cccccc" to "#CCC"
+204: Optimised color: Changed "#cccccc" to "#CCC"
+205: Invalid property in CSS3.0: gap
+208: Invalid property in CSS3.0: gap
+
+-----------------------------------
+CSSTidy 1.3 by Florian Schmitz 2005, 2006
+time: package/feeds/schimmelreiter/luci-app-mwan3/compile#0.45#1.16#1.39

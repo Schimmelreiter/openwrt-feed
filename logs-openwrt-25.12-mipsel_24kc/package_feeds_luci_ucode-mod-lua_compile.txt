@@ -1,0 +1,2 @@
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/ucode-mod-lua/ipkg-mipsel_24kc/ucode-mod-lua/usr/lib/ucode/lua.so: shared object
+time: package/feeds/luci/ucode-mod-lua/compile#0.67#0.85#1.64

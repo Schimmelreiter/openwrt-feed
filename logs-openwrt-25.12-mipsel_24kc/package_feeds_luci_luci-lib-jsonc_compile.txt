@@ -19,4 +19,4 @@ mkdir -p /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel
 cp jsonc.so /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-lib-jsonc/ipkg-install/usr/lib/lua/luci/jsonc.so
 make[3]: Leaving directory '/home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-lib-jsonc/src'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-lib-jsonc/ipkg-mipsel_24kc/luci-lib-jsonc/usr/lib/lua/luci/jsonc.so: shared object
-time: package/feeds/luci/luci-lib-jsonc/compile#0.65#1.23#2.03
+time: package/feeds/luci/luci-lib-jsonc/compile#0.58#0.81#1.46

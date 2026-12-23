@@ -27,4 +27,4 @@ mkdir -p /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel
 cp version.uc /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-base/ipkg-install/usr/share/ucode/luci/version.uc
 make[3]: Leaving directory '/home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-base/src'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-base/ipkg-mipsel_24kc/luci-base/usr/lib/ucode/luci/core.so: shared object
-time: package/feeds/luci/luci-base/compile#7.45#14.09#20.19
+time: package/feeds/luci/luci-base/compile#7.61#8.71#14.89

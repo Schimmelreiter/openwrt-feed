@@ -52,6 +52,6 @@ make[3]: Entering directory '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bui
   CC llmnr-query.c
   LD llmnr-query
 make[3]: Leaving directory '/home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/llmnrd-0.7'
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/llmnrd-0.7/ipkg-mipsel_24kc/llmnrd/usr/sbin/llmnrd: executable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/llmnrd-0.7/ipkg-mipsel_24kc/llmnrd/usr/sbin/llmnr-query: executable
-time: package/feeds/schimmelreiter/llmnrd/compile#0.92#1.23#3.46
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/llmnrd-0.7/ipkg-mipsel_24kc/llmnrd/usr/sbin/llmnrd: executable
+time: package/feeds/schimmelreiter/llmnrd/compile#0.91#0.80#2.75

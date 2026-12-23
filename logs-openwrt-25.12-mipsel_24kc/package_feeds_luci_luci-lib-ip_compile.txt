@@ -19,4 +19,4 @@ mkdir -p /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel
 cp ip.so /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-lib-ip/ipkg-install/usr/lib/lua/luci/ip.so
 make[3]: Leaving directory '/home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-lib-ip/src'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-lib-ip/ipkg-mipsel_24kc/luci-lib-ip/usr/lib/lua/luci/ip.so: shared object
-time: package/feeds/luci/luci-lib-ip/compile#1.02#1.26#2.44
+time: package/feeds/luci/luci-lib-ip/compile#0.97#0.78#1.84

@@ -1,4 +1,4 @@
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb2/lib/modules/6.12.112/ehci-platform.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb2/lib/modules/6.12.112/fsl-mph-dr-of.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb2/lib/modules/6.12.112/ehci-fsl.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-usb2-pci-6.12.112-r1.apk'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb2-pci/lib/modules/6.12.112/ehci-pci.ko: relocatable
@@ -63,8 +63,8 @@ rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mips
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-usb-serial-cypress-m8-6.12.112-r1.apk'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-serial-cypress-m8/lib/modules/6.12.112/cypress_m8.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-usb-serial-keyspan-6.12.112-r1.apk'
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-serial-keyspan/lib/modules/6.12.112/ezusb.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-serial-keyspan/lib/modules/6.12.112/keyspan.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-serial-keyspan/lib/modules/6.12.112/ezusb.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-usb-serial-option-6.12.112-r1.apk'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-serial-option/lib/modules/6.12.112/option.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-usb-serial-qualcomm-6.12.112-r1.apk'
@@ -74,16 +74,16 @@ rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mips
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-usb-storage-6.12.112-r1.apk'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage/lib/modules/6.12.112/usb-storage.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-usb-storage-extras-6.12.112-r1.apk'
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage-extras/lib/modules/6.12.112/ums-freecom.ko: relocatable
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage-extras/lib/modules/6.12.112/ums-alauda.ko: relocatable
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage-extras/lib/modules/6.12.112/ums-usbat.ko: relocatable
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage-extras/lib/modules/6.12.112/ums-sddr09.ko: relocatable
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage-extras/lib/modules/6.12.112/ums-cypress.ko: relocatable
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage-extras/lib/modules/6.12.112/ums-isd200.ko: relocatable
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage-extras/lib/modules/6.12.112/ums-karma.ko: relocatable
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage-extras/lib/modules/6.12.112/ums-datafab.ko: relocatable
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage-extras/lib/modules/6.12.112/ums-sddr55.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage-extras/lib/modules/6.12.112/ums-jumpshot.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage-extras/lib/modules/6.12.112/ums-freecom.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage-extras/lib/modules/6.12.112/ums-karma.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage-extras/lib/modules/6.12.112/ums-isd200.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage-extras/lib/modules/6.12.112/ums-datafab.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage-extras/lib/modules/6.12.112/ums-usbat.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage-extras/lib/modules/6.12.112/ums-alauda.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage-extras/lib/modules/6.12.112/ums-sddr09.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage-extras/lib/modules/6.12.112/ums-sddr55.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage-extras/lib/modules/6.12.112/ums-cypress.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-usb-storage-uas-6.12.112-r1.apk'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-usb-storage-uas/lib/modules/6.12.112/uas.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-usb-atm-6.12.112-r1.apk'
@@ -182,9 +182,9 @@ rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mips
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-video-core-6.12.112-r1.apk'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-video-core/lib/modules/6.12.112/videodev.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-video-videobuf2-6.12.112-r1.apk'
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-video-videobuf2/lib/modules/6.12.112/videobuf2-v4l2.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-video-videobuf2/lib/modules/6.12.112/videobuf2-common.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-video-videobuf2/lib/modules/6.12.112/videobuf2-memops.ko: relocatable
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-video-videobuf2/lib/modules/6.12.112/videobuf2-v4l2.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-video-videobuf2/lib/modules/6.12.112/videobuf2-vmalloc.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-video-pwc-6.12.112-r1.apk'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-video-pwc/lib/modules/6.12.112/pwc.ko: relocatable
@@ -292,8 +292,8 @@ removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt76
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-w1-slave-ds2438/lib/modules/6.12.112/w1_ds2438.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-ieee802154-6.12.112-r1.apk'
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-ieee802154-6lowpan-6.12.112-r1.apk'
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-ieee802154/lib/modules/6.12.112/ieee802154_socket.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-ieee802154/lib/modules/6.12.112/ieee802154.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-ieee802154/lib/modules/6.12.112/ieee802154_socket.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-mac802154-6.12.112-r1.apk'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-mac802154/lib/modules/6.12.112/mac802154.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-fakelb-6.12.112-r1.apk'
@@ -310,21 +310,21 @@ removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt76
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-ca8210/lib/modules/6.12.112/ca8210.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-ieee802154-6lowpan/lib/modules/6.12.112/ieee802154_6lowpan.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-mmc-mtk-6.12.112-r1.apk'
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-mmc-mtk/lib/modules/6.12.112/cqhci.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-mmc-mtk/lib/modules/6.12.112/mmc_hsq.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-mmc-mtk/lib/modules/6.12.112/mtk-sd.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-mmc-mtk/lib/modules/6.12.112/cqhci.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-sdhci-mt7620-6.12.112-r1.apk'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-sdhci-mt7620/lib/modules/6.12.112/mtk_sd.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-dma-ralink-6.12.112-r1.apk'
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-dma-ralink/lib/modules/6.12.112/virt-dma.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-dma-ralink/lib/modules/6.12.112/ralink-gdma.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-dma-ralink/lib/modules/6.12.112/virt-dma.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-hsdma-mtk-6.12.112-r1.apk'
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-hsdma-mtk/lib/modules/6.12.112/hsdma-mt7621.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-hsdma-mtk/lib/modules/6.12.112/virt-dma.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-hsdma-mtk/lib/modules/6.12.112/hsdma-mt7621.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-sound-mt7620-6.12.112-r1.apk'
-rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-sound-mt7620/lib/modules/6.12.112/snd-soc-ralink-i2s.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-sound-mt7620/lib/modules/6.12.112/snd-soc-simple-card-utils.ko: relocatable
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-sound-mt7620/lib/modules/6.12.112/snd-soc-simple-card.ko: relocatable
+rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-sound-mt7620/lib/modules/6.12.112/snd-soc-ralink-i2s.ko: relocatable
 removed '/home/runner/work/openwrt-feed/openwrt-feed/sdk/bin/targets/ramips/mt7621/packages/kmod-keyboard-sx951x-6.12.112-r1.apk'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/packages/ipkg-mipsel_24kc/kmod-keyboard-sx951x/lib/modules/6.12.112/sx951x.ko: relocatable
 NOTICE: module '/home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/linux-ramips_mt7621/linux-6.12.112/crypto/crypto_acompress.ko' is built-in.
@@ -397,4 +397,4 @@ WARNING: kmod-sound-hda-codec-ca0132 is not available in the kernel config - gen
 WARNING: kmod-sound-hda-codec-conexant is not available in the kernel config - generating empty package
 WARNING: kmod-sound-hda-codec-via is not available in the kernel config - generating empty package
 WARNING: kmod-sound-hda-codec-hdmi is not available in the kernel config - generating empty package
-time: package/kernel/linux/compile#98.58#202.30#269.44
+time: package/kernel/linux/compile#96.98#125.69#188.22

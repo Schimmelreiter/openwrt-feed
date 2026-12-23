@@ -1,1 +1,1 @@
-time: package/feeds/luci/luci-compat/compile#0.77#1.66#2.25
+time: package/feeds/luci/luci-compat/compile#0.80#1.00#1.65

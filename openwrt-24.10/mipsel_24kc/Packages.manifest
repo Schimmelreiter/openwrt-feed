@@ -6,34 +6,34 @@ SourceName: llmnrd
 License: GPL-2.0-only
 LicenseFiles: COPYING
 Section: net
-SourceDateEpoch: 1796470177
+SourceDateEpoch: 1798046919
 URL: https://github.com/Schimmelreiter/llmnrd
 Maintainer: Schimmelreiter
 Architecture: mipsel_24kc
 Installed-Size: 143360
 Filename: llmnrd_0.7-r2_mipsel_24kc.ipk
-Size: 14007
-SHA256sum: e32e39f274fde7bf8f2eb8a7c7b4974138e0b7508fc6b02cfc7a55b7458c0f65
+Size: 14004
+SHA256sum: 77693f5a1f448b8b648a94ef1f2ab30b3ffb1fa56c7c8cfccff1850fcc241a97
 Description:  llmnrd answers Link-Local Multicast Name Resolution (RFC 4795) queries,
  so Windows clients can resolve this device's host name on the local
  network without a DNS entry. IPv4 and IPv6 are supported.
 
 Package: lltd
-Version: 1.0.0-r4
+Version: 1.0.1-r1
 Depends: libc
 Source: /home/runner/work/openwrt-feed/openwrt-feed/feed/net/lltd
 SourceName: lltd
 License: GPL-3.0-or-later
 LicenseFiles: LICENSE
 Section: net
-SourceDateEpoch: 1796470177
+SourceDateEpoch: 1798046919
 URL: https://github.com/Schimmelreiter/lltd
 Maintainer: Schimmelreiter
 Architecture: mipsel_24kc
 Installed-Size: 81920
-Filename: lltd_1.0.0-r4_mipsel_24kc.ipk
-Size: 19930
-SHA256sum: 46fcbeba623b91151979879cf3a896301371b317838f66a6d69f894c86c3f06c
+Filename: lltd_1.0.1-r1_mipsel_24kc.ipk
+Size: 21337
+SHA256sum: ac0477d7f85f6402bd7f161af4d8452887df1c222264bd0149f06bc2daf23ee6
 Description:  Responder for the Link Layer Topology Discovery protocol (MS-LLTD):
  the device appears in the Windows network map with name, address,
  medium, speed and icon, and takes part in topology tests. Handles
@@ -46,63 +46,63 @@ Source: /home/runner/work/openwrt-feed/openwrt-feed/feed/luci/luci-app-mwan3
 SourceName: luci-app-mwan3
 License: GPL-2.0
 Section: luci
-SourceDateEpoch: 1796470177
+SourceDateEpoch: 1798046919
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 163840
 Filename: luci-app-mwan3_26.999.3.6.12-r2_all.ipk
-Size: 36013
-SHA256sum: ae8b6d6811d1984775acf0569a2cda75a4fd5aa1b3383f2f3ad11f28fc553aeb
+Size: 36021
+SHA256sum: 61ba9050b061b121022eb66106d4d2e63ee20abd68da57bcb9ced2e620d0f42b
 Description:  LuCI support for the MWAN3 MultiWAN Manager
 
 Package: luci-app-samba
-Version: 26.339.41377~5748c3e
+Version: 26.357.62919~8e58626
 Depends: libc, luci-compat, samba36-server, luci-lua-runtime
 Source: /home/runner/work/openwrt-feed/openwrt-feed/feed/luci/luci-app-samba
 SourceName: luci-app-samba
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1796470177
+SourceDateEpoch: 1798046919
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
 Installed-Size: 20480
-Filename: luci-app-samba_26.339.41377~5748c3e_all.ipk
-Size: 3334
-SHA256sum: 77d4373a7a9228d8dc3bb564feafef7a94366bf8d07f7bc66fce413a008320a4
+Filename: luci-app-samba_26.357.62919~8e58626_all.ipk
+Size: 3327
+SHA256sum: 9160e5f4d4b8e7df6d1512f9eac2334c2d5071edf846ebb4151c0c3fe06d00bd
 Description:  Network Shares - Samba SMB/CIFS module
 
 Package: luci-i18n-mwan3-de
-Version: 26.339.41377~5748c3e
+Version: 26.357.62919~8e58626
 Depends: libc, luci-app-mwan3
 Source: /home/runner/work/openwrt-feed/openwrt-feed/feed/luci/luci-app-mwan3
 SourceName: luci-app-mwan3
 License: GPL-2.0
 Section: luci
-SourceDateEpoch: 1796470177
+SourceDateEpoch: 1798046919
 Maintainer: Florian Eckert <fe@dev.tdt.de>
 Architecture: all
 Installed-Size: 20480
-Filename: luci-i18n-mwan3-de_26.339.41377~5748c3e_all.ipk
-Size: 5596
-SHA256sum: 447a36e99c03710c64923660c814bfd491f5916cf151425d98e1fcab9a3fd399
+Filename: luci-i18n-mwan3-de_26.357.62919~8e58626_all.ipk
+Size: 5600
+SHA256sum: 01016b247fccabc9ca927c8f26d6eea6f38afa70edc8f2993f1c1ba1e1ddfd5c
 Description:  Translation for luci-app-mwan3 - Deutsch (German)
 
 Package: luci-i18n-samba-de
-Version: 26.339.41377~5748c3e
+Version: 26.357.62919~8e58626
 Depends: libc, luci-app-samba
 Source: /home/runner/work/openwrt-feed/openwrt-feed/feed/luci/luci-app-samba
 SourceName: luci-app-samba
 License: Apache-2.0
 Section: luci
-SourceDateEpoch: 1796470177
+SourceDateEpoch: 1798046919
 Maintainer: Schimmelreiter
 Architecture: all
 Installed-Size: 10240
-Filename: luci-i18n-samba-de_26.339.41377~5748c3e_all.ipk
-Size: 2355
-SHA256sum: 32bd685be56ec475f0674e9d314d65ae357461c367c840a7a01aa1242ae4c01a
+Filename: luci-i18n-samba-de_26.357.62919~8e58626_all.ipk
+Size: 2357
+SHA256sum: 951acdfbc7baecc8aa1869bf530e64c49fd330850bb30a0559a567a98c52ba03
 Description:  Translation for luci-app-samba - Deutsch (German)
 
 Package: mwan3
@@ -112,13 +112,13 @@ Source: /home/runner/work/openwrt-feed/openwrt-feed/feed/net/mwan3
 SourceName: mwan3
 License: GPL-2.0
 Section: net
-SourceDateEpoch: 1796470177
+SourceDateEpoch: 1798046919
 Maintainer: Florian Eckert <fe@dev.tdt.de>
 Architecture: mipsel_24kc
 Installed-Size: 430080
 Filename: mwan3_3.6.12-r2_mipsel_24kc.ipk
-Size: 84488
-SHA256sum: d188c477c531b2c685f8e8c897f300977d650718d61b2e3c32f95ac7f538e212
+Size: 84407
+SHA256sum: 02c0b947e6f536147feb50491489e842d3ad4f576879f68965fa7ef3b66d2603
 Description:  Hotplug script which makes configuration of multiple WAN interfaces simple
  and manageable. With loadbalancing/failover support for up to 250 wan
  interfaces, connection tracking and an easy to manage traffic ruleset.
@@ -133,15 +133,15 @@ SourceName: samba
 License: GPL-3.0
 LicenseFiles: COPYING
 Section: net
-SourceDateEpoch: 1796470177
+SourceDateEpoch: 1798046919
 URL: https://www.samba.org/
 CPE-ID: cpe:/a:samba:samba
 Maintainer: Schimmelreiter
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: samba36-hotplug_3.6.25-r15_mipsel_24kc.ipk
-Size: 1434
-SHA256sum: e819e9b7eea5c1426c38fadb652b5d687fae2e1f23fa7abadbb180e8986a5c16
+Size: 1436
+SHA256sum: 085734f6c955ca2a0326c858f0e3b3ee8a8df72ae3c456829ef6461ba3f4cbdd
 Description:  Samba 3.6 SMB/CIFS hotplug script for auto sharing
 
 Package: samba36-server
@@ -152,15 +152,15 @@ SourceName: samba
 License: GPL-3.0
 LicenseFiles: COPYING
 Section: net
-SourceDateEpoch: 1796470177
+SourceDateEpoch: 1798046919
 URL: https://www.samba.org/
 CPE-ID: cpe:/a:samba:samba
 Maintainer: Schimmelreiter
 Architecture: mipsel_24kc
 Installed-Size: 1423360
 Filename: samba36-server_3.6.25-r15_mipsel_24kc.ipk
-Size: 779304
-SHA256sum: 674a2a4ea346382159111897d011f7efe01b9757c1e8f26b84289ceaae500566
+Size: 775078
+SHA256sum: 753a84746c3afd4140e75c1c53fdc9ff5fca7258ababe6877a21c36e250f0e89
 Description:  The Samba software suite is a collection of programs that implements the
  SMB protocol for UNIX systems, allowing you to serve files and printers to
  Windows, NT, OS/2 and DOS clients. This protocol is sometimes also referred
@@ -174,14 +174,14 @@ SourceName: wsdd2
 License: GPL-3.0-only
 LicenseFiles: COPYING
 Section: net
-SourceDateEpoch: 1796470177
+SourceDateEpoch: 1798046919
 URL: https://github.com/Netgear/wsdd2
 Maintainer: Schimmelreiter
 Architecture: mipsel_24kc
 Installed-Size: 81920
 Filename: wsdd2_2023.12.21~b676d8ac-r10_mipsel_24kc.ipk
-Size: 17426
-SHA256sum: 1e1abc65e0eff12227ee3db2c41fe99ba09c5e4c46e8e9ed3071f29217808e7b
+Size: 17427
+SHA256sum: 348e7fb59dc17afc9466f470f88c378da510005302fadedafb3365b19cced75e
 Description:  Web Services for Devices or Web Services on Devices (WSD),
  is a Microsoft API to simplify programming connections to web service
  enabled devices, such as printers, scanners and file shares.

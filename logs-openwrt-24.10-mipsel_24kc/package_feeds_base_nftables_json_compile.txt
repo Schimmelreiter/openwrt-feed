@@ -1,1 +1,1 @@
-time: package/feeds/base/nftables/json/compile#0.20#0.31#0.47
+time: package/feeds/base/nftables/json/compile#0.26#0.52#0.86

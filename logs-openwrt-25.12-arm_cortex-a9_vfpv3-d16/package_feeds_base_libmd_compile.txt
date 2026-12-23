@@ -1,2 +1,2 @@
 Makefile:47: WARNING: skipping libmd -- package has no install section
-time: package/feeds/base/libmd/compile#0.25#0.60#0.85
+time: package/feeds/base/libmd/compile#0.21#0.48#0.72

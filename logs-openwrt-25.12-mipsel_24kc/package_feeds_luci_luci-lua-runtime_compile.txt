@@ -26,4 +26,4 @@ cp parser.so /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mi
 cp version.lua /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-lua-runtime/ipkg-install/usr/lib/lua/luci/version.lua
 make[3]: Leaving directory '/home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-lua-runtime/src'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-lua-runtime/ipkg-mipsel_24kc/luci-lua-runtime/usr/lib/lua/luci/template/parser.so: shared object
-time: package/feeds/luci/luci-lua-runtime/compile#1.11#0.86#1.80
+time: package/feeds/luci/luci-lua-runtime/compile#1.12#1.36#2.23

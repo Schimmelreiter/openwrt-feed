@@ -42,4 +42,4 @@ mkdir -p /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel
 cp -pR dist/* /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-lib-nixio/ipkg-install/
 make[3]: Leaving directory '/home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-lib-nixio/src'
 rstrip.sh: /home/runner/work/openwrt-feed/openwrt-feed/sdk/build_dir/target-mipsel_24kc_musl/luci-lib-nixio/ipkg-mipsel_24kc/luci-lib-nixio/usr/lib/lua/nixio.so: shared object
-time: package/feeds/luci/luci-lib-nixio/compile#2.02#1.23#3.54
+time: package/feeds/luci/luci-lib-nixio/compile#2.21#1.87#4.40

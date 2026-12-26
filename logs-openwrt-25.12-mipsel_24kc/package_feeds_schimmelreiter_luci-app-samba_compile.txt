@@ -1,1 +1,1 @@
-time: package/feeds/schimmelreiter/luci-app-samba/compile#0.48#0.72#1.01
+time: package/feeds/schimmelreiter/luci-app-samba/compile#0.42#1.13#1.35

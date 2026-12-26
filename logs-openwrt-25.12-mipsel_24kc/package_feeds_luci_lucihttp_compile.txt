@@ -1,1 +1,1 @@
-time: package/feeds/luci/lucihttp/compile#0.22#0.34#0.55
+time: package/feeds/luci/lucihttp/compile#0.22#0.50#0.69

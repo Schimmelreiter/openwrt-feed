@@ -1,3 +1,17 @@
+Package: geoblock
+Version: 1.0.0-r1
+Depends: libc, firewall4, curl, ca-bundle
+License: Apache-2.0
+Section: net
+Architecture: all
+Installed-Size: 30720
+Filename: geoblock_1.0.0-r1_all.ipk
+Size: 6075
+SHA256sum: 3d267eb43fb4696e242bde972ccb98f9cabd980a7a277d44f29df989b92507f7
+Description:  Accepts new connections from the internet only from selected countries.
+ Uses its own nftables table in front of fw4 and the aggregated country
+ lists of ipdeny.com (IPv4 and IPv6). Outbound connections are not affected.
+
 Package: llmnrd
 Version: 0.7-r2
 Depends: libc
@@ -7,8 +21,8 @@ URL: https://github.com/Schimmelreiter/llmnrd
 Architecture: mipsel_24kc
 Installed-Size: 143360
 Filename: llmnrd_0.7-r2_mipsel_24kc.ipk
-Size: 14004
-SHA256sum: 77693f5a1f448b8b648a94ef1f2ab30b3ffb1fa56c7c8cfccff1850fcc241a97
+Size: 13999
+SHA256sum: d8ab8cc45ad795fa456b1910c2aa91c14e119b6d7abe94efdedae629c35c86cd
 Description:  llmnrd answers Link-Local Multicast Name Resolution (RFC 4795) queries,
  so Windows clients can resolve this device's host name on the local
  network without a DNS entry. IPv4 and IPv6 are supported.
@@ -22,12 +36,25 @@ URL: https://github.com/Schimmelreiter/lltd
 Architecture: mipsel_24kc
 Installed-Size: 81920
 Filename: lltd_1.0.1-r1_mipsel_24kc.ipk
-Size: 21337
-SHA256sum: ac0477d7f85f6402bd7f161af4d8452887df1c222264bd0149f06bc2daf23ee6
+Size: 21332
+SHA256sum: a2bc6c207c9cf2e366165f8ede874430c854abc3b840f7e5ac3f4b6ffb36bf62
 Description:  Responder for the Link Layer Topology Discovery protocol (MS-LLTD):
  the device appears in the Windows network map with name, address,
  medium, speed and icon, and takes part in topology tests. Handles
  bridges with DSA switches (local FDB entries for test addresses).
+
+Package: luci-app-geoblock
+Version: 1.0.0-r1
+Depends: libc, luci-base, geoblock, rpcd-mod-ucode, nftables-json
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Architecture: all
+Installed-Size: 40960
+Filename: luci-app-geoblock_1.0.0-r1_all.ipk
+Size: 10695
+SHA256sum: 991e9091b4b846bb230fbece4b7070054268864c1cfe53b5858254fc648a4585
+Description:  LuCI support for geoblock (country filter)
 
 Package: luci-app-mwan3
 Version: 26.999.3.6.12-r2
@@ -38,45 +65,57 @@ URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 163840
 Filename: luci-app-mwan3_26.999.3.6.12-r2_all.ipk
-Size: 36021
-SHA256sum: 61ba9050b061b121022eb66106d4d2e63ee20abd68da57bcb9ced2e620d0f42b
+Size: 36013
+SHA256sum: 51bfe87be07167cfc93ed839551c92b624e16c2b8d0ec1d5fa673ca15fbf2b82
 Description:  LuCI support for the MWAN3 MultiWAN Manager
 
 Package: luci-app-samba
-Version: 26.357.62919~8e58626
+Version: 26.360.33861~a0c0129
 Depends: libc, luci-compat, samba36-server, luci-lua-runtime
 License: Apache-2.0
 Section: luci
 URL: https://github.com/openwrt/luci
 Architecture: all
 Installed-Size: 20480
-Filename: luci-app-samba_26.357.62919~8e58626_all.ipk
-Size: 3327
-SHA256sum: 9160e5f4d4b8e7df6d1512f9eac2334c2d5071edf846ebb4151c0c3fe06d00bd
+Filename: luci-app-samba_26.360.33861~a0c0129_all.ipk
+Size: 3325
+SHA256sum: cb762b4091c62ba586af972586471b6466dea0a987014c9a78b1bcf106e17373
 Description:  Network Shares - Samba SMB/CIFS module
 
+Package: luci-i18n-geoblock-de
+Version: 26.360.33861~a0c0129
+Depends: libc, luci-app-geoblock
+License: Apache-2.0
+Section: luci
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-geoblock-de_26.360.33861~a0c0129_all.ipk
+Size: 3547
+SHA256sum: c34b1f14bfe6d298bb6af78f6ee1bab374bb0535d4eaecb4c8493019c5ae76d2
+Description:  Translation for luci-app-geoblock - Deutsch (German)
+
 Package: luci-i18n-mwan3-de
-Version: 26.357.62919~8e58626
+Version: 26.360.33861~a0c0129
 Depends: libc, luci-app-mwan3
 License: GPL-2.0
 Section: luci
 Architecture: all
 Installed-Size: 20480
-Filename: luci-i18n-mwan3-de_26.357.62919~8e58626_all.ipk
-Size: 5600
-SHA256sum: 01016b247fccabc9ca927c8f26d6eea6f38afa70edc8f2993f1c1ba1e1ddfd5c
+Filename: luci-i18n-mwan3-de_26.360.33861~a0c0129_all.ipk
+Size: 5593
+SHA256sum: 8e0c773ac53cecb4d83539d0c005b2fc69690283030f7788aeaa7d38240eee37
 Description:  Translation for luci-app-mwan3 - Deutsch (German)
 
 Package: luci-i18n-samba-de
-Version: 26.357.62919~8e58626
+Version: 26.360.33861~a0c0129
 Depends: libc, luci-app-samba
 License: Apache-2.0
 Section: luci
 Architecture: all
 Installed-Size: 10240
-Filename: luci-i18n-samba-de_26.357.62919~8e58626_all.ipk
-Size: 2357
-SHA256sum: 951acdfbc7baecc8aa1869bf530e64c49fd330850bb30a0559a567a98c52ba03
+Filename: luci-i18n-samba-de_26.360.33861~a0c0129_all.ipk
+Size: 2350
+SHA256sum: 11f79c6ea2929fc7fc25b96d4888153f1310a289ddc4d26ff9a52b71e96fea99
 Description:  Translation for luci-app-samba - Deutsch (German)
 
 Package: mwan3
@@ -87,8 +126,8 @@ Section: net
 Architecture: mipsel_24kc
 Installed-Size: 430080
 Filename: mwan3_3.6.12-r2_mipsel_24kc.ipk
-Size: 84407
-SHA256sum: 02c0b947e6f536147feb50491489e842d3ad4f576879f68965fa7ef3b66d2603
+Size: 84459
+SHA256sum: e29570674e3fb847b97f6dcd8c43ee7c3151c005b114dd301fbce632731efaae
 Description:  Hotplug script which makes configuration of multiple WAN interfaces simple
  and manageable. With loadbalancing/failover support for up to 250 wan
  interfaces, connection tracking and an easy to manage traffic ruleset.
@@ -105,8 +144,8 @@ CPE-ID: cpe:/a:samba:samba
 Architecture: mipsel_24kc
 Installed-Size: 10240
 Filename: samba36-hotplug_3.6.25-r15_mipsel_24kc.ipk
-Size: 1436
-SHA256sum: 085734f6c955ca2a0326c858f0e3b3ee8a8df72ae3c456829ef6461ba3f4cbdd
+Size: 1428
+SHA256sum: 53bbf684e2fdfc9d1eb2775789bea08d5b3f97bdeec20e8232348f3ae5c26e2c
 Description:  Samba 3.6 SMB/CIFS hotplug script for auto sharing
 
 Package: samba36-server
@@ -119,8 +158,8 @@ CPE-ID: cpe:/a:samba:samba
 Architecture: mipsel_24kc
 Installed-Size: 1423360
 Filename: samba36-server_3.6.25-r15_mipsel_24kc.ipk
-Size: 775078
-SHA256sum: 753a84746c3afd4140e75c1c53fdc9ff5fca7258ababe6877a21c36e250f0e89
+Size: 777546
+SHA256sum: 63debf1b8d3e76727e160cafc57567e0881fc4e6466e06663b97f626f72b04aa
 Description:  The Samba software suite is a collection of programs that implements the
  SMB protocol for UNIX systems, allowing you to serve files and printers to
  Windows, NT, OS/2 and DOS clients. This protocol is sometimes also referred
@@ -135,8 +174,8 @@ URL: https://github.com/Netgear/wsdd2
 Architecture: mipsel_24kc
 Installed-Size: 81920
 Filename: wsdd2_2023.12.21~b676d8ac-r10_mipsel_24kc.ipk
-Size: 17427
-SHA256sum: 348e7fb59dc17afc9466f470f88c378da510005302fadedafb3365b19cced75e
+Size: 17428
+SHA256sum: de7518740b92036149bb34617bef169cf3db9feba6f07c50ad99802968b4d6a9
 Description:  Web Services for Devices or Web Services on Devices (WSD),
  is a Microsoft API to simplify programming connections to web service
  enabled devices, such as printers, scanners and file shares.

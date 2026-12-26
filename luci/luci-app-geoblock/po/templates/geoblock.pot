@@ -1,0 +1,302 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8"
+
+msgid "Europe"
+msgstr ""
+
+msgid "North America"
+msgstr ""
+
+msgid "Latin America"
+msgstr ""
+
+msgid "Caribbean"
+msgstr ""
+
+msgid "Africa"
+msgstr ""
+
+msgid "Asia and Middle East"
+msgstr ""
+
+msgid "Oceania and Antarctica"
+msgstr ""
+
+msgid "EU (no specific country)"
+msgstr ""
+
+msgid "Asia/Pacific (no specific country)"
+msgstr ""
+
+msgid "Not a valid IP address."
+msgstr ""
+
+msgid "The filter is switched off."
+msgstr ""
+
+msgid "Another job is still running."
+msgstr ""
+
+msgid "Invalid list of IPsec countries."
+msgstr ""
+
+msgid "Invalid TCP ports."
+msgstr ""
+
+msgid "Invalid UDP ports."
+msgstr ""
+
+msgid "Invalid mode."
+msgstr ""
+
+msgid "Invalid device name."
+msgstr ""
+
+msgid "The settings file is damaged."
+msgstr ""
+
+msgid "The settings could not be written."
+msgstr ""
+
+msgid "Ports open worldwide, TCP"
+msgstr ""
+
+msgid "Ports open worldwide, UDP"
+msgstr ""
+
+msgid "Allowed country, IPv4"
+msgstr ""
+
+msgid "Allowed country, IPv6"
+msgstr ""
+
+msgid "IPsec from allowed country, IPv4"
+msgstr ""
+
+msgid "IPsec from allowed country, IPv6"
+msgstr ""
+
+msgid "Other country, IPv4"
+msgstr ""
+
+msgid "Other country, IPv6"
+msgstr ""
+
+msgid "SSH (alternative port)"
+msgstr ""
+
+msgid "Telnet (alternative port)"
+msgstr ""
+
+msgid "HTTP (alternative port)"
+msgstr ""
+
+msgid "HTTPS (alternative port)"
+msgstr ""
+
+msgid "Video recorders/cameras"
+msgstr ""
+
+msgid "Enigma2 streaming"
+msgstr ""
+
+msgid "Enigma2 transcoding"
+msgstr ""
+
+msgid "Search country"
+msgstr ""
+
+msgid "Others"
+msgstr ""
+
+msgid "%d of %d"
+msgstr ""
+
+msgid "1 country selected"
+msgstr ""
+
+msgid "%d countries selected"
+msgstr ""
+
+msgid "%s IPv4 and %s IPv6 networks"
+msgstr ""
+
+msgid "All"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "Off: connections from all countries reach the firewall"
+msgstr ""
+
+msgid "Active: other countries are dropped"
+msgstr ""
+
+msgid "Counting only: nothing is dropped"
+msgstr ""
+
+msgid "Country lists of %s, %s IPv4 and %s IPv6 networks."
+msgstr ""
+
+msgid "No country lists yet. Select the allowed countries under Settings."
+msgstr ""
+
+msgid "The stored lists do not match the selected countries. Please update the lists."
+msgstr ""
+
+msgid "Connection attempts since the last loading"
+msgstr ""
+
+msgid "Packets"
+msgstr ""
+
+msgid "dropped"
+msgstr ""
+
+msgid "only counted"
+msgstr ""
+
+msgid "Switch off"
+msgstr ""
+
+msgid "Switch on"
+msgstr ""
+
+msgid "Applied."
+msgstr ""
+
+msgid "That did not work."
+msgstr ""
+
+msgid "%s different sources in the last 24 hours. The 25 most frequent ones are shown."
+msgstr ""
+
+msgid "Sources"
+msgstr ""
+
+msgid "Address"
+msgstr ""
+
+msgid "Destination ports"
+msgstr ""
+
+msgid "Port"
+msgstr ""
+
+msgid "Usual service"
+msgstr ""
+
+msgid "Switch the GeoBlocker off?"
+msgstr ""
+
+msgid "Connections from all countries will reach the firewall again. The filter comes back by itself at the next reboot or weekly list update."
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Select at least one allowed country."
+msgstr ""
+
+msgid "Please enter TCP ports as numbers or ranges, for example 113, 2000-2009."
+msgstr ""
+
+msgid "Please enter UDP ports as numbers or ranges, for example 113, 2000-2009."
+msgstr ""
+
+msgid "Loading…"
+msgstr ""
+
+msgid "Being applied, this takes up to a minute."
+msgstr ""
+
+msgid "Update lists"
+msgstr ""
+
+msgid "Save and apply"
+msgstr ""
+
+msgid "automatic"
+msgstr ""
+
+msgid "Drop"
+msgstr ""
+
+msgid "Only count"
+msgstr ""
+
+msgid "IPv4 or IPv6"
+msgstr ""
+
+msgid "IP address"
+msgstr ""
+
+msgid "allowed country"
+msgstr ""
+
+msgid "not in an allowed country"
+msgstr ""
+
+msgid "Check"
+msgstr ""
+
+msgid "Overview"
+msgstr ""
+
+msgid "Check an address"
+msgstr ""
+
+msgid "Rejected"
+msgstr ""
+
+msgid "Refresh"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Other countries"
+msgstr ""
+
+msgid "With \"Only count\" you can try a change without locking anyone out."
+msgstr ""
+
+msgid "TCP ports open worldwide"
+msgstr ""
+
+msgid "Ports on the target device for which the country does not matter. They still have to be opened in the firewall."
+msgstr ""
+
+msgid "UDP ports open worldwide"
+msgstr ""
+
+msgid "Numbers and ranges, separated by commas."
+msgstr ""
+
+msgid "Internet devices"
+msgstr ""
+
+msgid "Devices the internet comes in on, separated by spaces. Empty: all devices of the firewall zone \"wan\"."
+msgstr ""
+
+msgid "Allowed countries"
+msgstr ""
+
+msgid "New connections from the internet are only accepted from these countries. Outbound connections are not affected."
+msgstr ""
+
+msgid "IPsec only from these countries"
+msgstr ""
+
+msgid "Without a selection the allowed countries apply to IPsec as well."
+msgstr ""
+
+msgid "GeoBlocker"
+msgstr ""
+
+msgid "Filters new connections from the internet by country of origin before the firewall checks them."
+msgstr ""
+
+msgid "Grant access to the geoblock settings and status"
+msgstr ""

@@ -13,6 +13,8 @@ GitHub Actions with the official OpenWrt SDK containers
 | `wsdd2` | WS-Discovery responder (Windows "Network" folder), patched: URLs and device category in `-b` |
 | `mwan3` | Multi-WAN manager, nftables port 3.x by [dl12345](https://github.com/dl12345/mwan3) (own `table inet mwan3`, no iptables/ipset) |
 | `luci-app-mwan3`, `luci-i18n-mwan3-de` | LuCI pages for mwan3 3.x ([source](https://github.com/dl12345/luci-app-mwan3)) |
+| `geoblock` | Country filter for inbound connections (own nftables table in front of fw4, lists from ipdeny.com, IPv4 and IPv6) |
+| `luci-app-geoblock`, `luci-i18n-geoblock-de` | LuCI page for geoblock: status, rejected sources, country selection |
 
 ## Build targets
 
@@ -48,6 +50,7 @@ echo "https://raw.githubusercontent.com/Schimmelreiter/openwrt-feed/packages/ope
 apk update
 apk add lltd llmnrd wsdd2 samba36-server luci-app-samba luci-i18n-samba-de
 apk add mwan3 luci-app-mwan3 luci-i18n-mwan3-de
+apk add geoblock luci-app-geoblock luci-i18n-geoblock-de
 ```
 
 ### OpenWrt 24.10 (opkg, `mipsel_24kc`)
@@ -99,4 +102,7 @@ src-git schimmelreiter https://github.com/Schimmelreiter/openwrt-feed.git
   Makefile header) with `PKG_RELEASE` raised by one, so they replace a release
   asset installed with `--allow-untrusted`. To update: copy the new tag over
   `net/mwan3` and `luci/luci-app-mwan3`, keep the header note and the release bump.
+* `geoblock` stays off until countries are selected (LuCI: Network -> GeoBlocker,
+  or `/etc/geoblock/geoblock.conf`). It opens no ports, it only filters by country
+  before the firewall rules apply.
 * Each package documents its UCI options in `/etc/config.readme/<name>.readme`.

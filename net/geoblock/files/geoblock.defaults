@@ -1,0 +1,9 @@
+#!/bin/sh
+# weekly update of the country lists, at a random time of night
+mkdir -p /etc/crontabs
+grep -qs '/usr/sbin/geoblock update' /etc/crontabs/root && exit 0
+r=$(hexdump -n 2 -e '1/2 "%u"' /dev/urandom)
+echo "$((r % 60)) $((2 + r / 60 % 4)) * * $((r / 240 % 7)) [ -x /usr/sbin/geoblock ] && /usr/sbin/geoblock update >/dev/null 2>&1" >> /etc/crontabs/root
+/etc/init.d/cron enable
+/etc/init.d/cron restart
+exit 0

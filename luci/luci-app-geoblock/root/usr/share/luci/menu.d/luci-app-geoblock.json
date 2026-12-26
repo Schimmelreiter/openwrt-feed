@@ -1,0 +1,8 @@
+{
+	"admin/network/geoblock": {
+		"title": "GeoBlocker",
+		"order": 61,
+		"action": { "type": "view", "path": "geoblock/main" },
+		"depends": { "acl": [ "luci-app-geoblock" ] }
+	}
+}

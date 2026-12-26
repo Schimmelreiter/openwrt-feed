@@ -1,0 +1,307 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Europe"
+msgstr "Europa"
+
+msgid "North America"
+msgstr "Nordamerika"
+
+msgid "Latin America"
+msgstr "Lateinamerika"
+
+msgid "Caribbean"
+msgstr "Karibik"
+
+msgid "Africa"
+msgstr "Afrika"
+
+msgid "Asia and Middle East"
+msgstr "Asien und Nahost"
+
+msgid "Oceania and Antarctica"
+msgstr "Ozeanien und Antarktis"
+
+msgid "EU (no specific country)"
+msgstr "EU (keinem Land zugeordnet)"
+
+msgid "Asia/Pacific (no specific country)"
+msgstr "Asien/Pazifik (keinem Land zugeordnet)"
+
+msgid "Not a valid IP address."
+msgstr "Keine gültige IP-Adresse."
+
+msgid "The filter is switched off."
+msgstr "Der GeoBlocker ist ausgeschaltet."
+
+msgid "Another job is still running."
+msgstr "Es läuft noch ein Auftrag."
+
+msgid "Invalid list of IPsec countries."
+msgstr "Ungültige Länderauswahl für IPsec."
+
+msgid "Invalid TCP ports."
+msgstr "Ungültige TCP-Ports."
+
+msgid "Invalid UDP ports."
+msgstr "Ungültige UDP-Ports."
+
+msgid "Invalid mode."
+msgstr "Ungültiger Modus."
+
+msgid "Invalid device name."
+msgstr "Ungültiger Gerätename."
+
+msgid "The settings file is damaged."
+msgstr "Die Einstellungsdatei ist beschädigt."
+
+msgid "The settings could not be written."
+msgstr "Die Einstellungen konnten nicht geschrieben werden."
+
+msgid "Ports open worldwide, TCP"
+msgstr "Weltweit offene Ports, TCP"
+
+msgid "Ports open worldwide, UDP"
+msgstr "Weltweit offene Ports, UDP"
+
+msgid "Allowed country, IPv4"
+msgstr "Erlaubtes Land, IPv4"
+
+msgid "Allowed country, IPv6"
+msgstr "Erlaubtes Land, IPv6"
+
+msgid "IPsec from allowed country, IPv4"
+msgstr "IPsec aus erlaubtem Land, IPv4"
+
+msgid "IPsec from allowed country, IPv6"
+msgstr "IPsec aus erlaubtem Land, IPv6"
+
+msgid "Other country, IPv4"
+msgstr "Anderes Land, IPv4"
+
+msgid "Other country, IPv6"
+msgstr "Anderes Land, IPv6"
+
+msgid "SSH (alternative port)"
+msgstr "SSH (Ausweichport)"
+
+msgid "Telnet (alternative port)"
+msgstr "Telnet (Ausweichport)"
+
+msgid "HTTP (alternative port)"
+msgstr "HTTP (Ausweichport)"
+
+msgid "HTTPS (alternative port)"
+msgstr "HTTPS (Ausweichport)"
+
+msgid "Video recorders/cameras"
+msgstr "Videorekorder/Kameras"
+
+msgid "Enigma2 streaming"
+msgstr "Enigma2-Streaming"
+
+msgid "Enigma2 transcoding"
+msgstr "Enigma2-Transcoding"
+
+msgid "Search country"
+msgstr "Land suchen"
+
+msgid "Others"
+msgstr "Weitere"
+
+msgid "%d of %d"
+msgstr "%d von %d"
+
+msgid "1 country selected"
+msgstr "1 Land ausgewählt"
+
+msgid "%d countries selected"
+msgstr "%d Länder ausgewählt"
+
+msgid "%s IPv4 and %s IPv6 networks"
+msgstr "%s IPv4- und %s IPv6-Netze"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "None"
+msgstr "Keine"
+
+msgid "Off: connections from all countries reach the firewall"
+msgstr "Ausgeschaltet: Verbindungen aus allen Ländern erreichen die Firewall"
+
+msgid "Active: other countries are dropped"
+msgstr "Aktiv: andere Länder werden verworfen"
+
+msgid "Counting only: nothing is dropped"
+msgstr "Nur zählen: es wird nichts verworfen"
+
+msgid "Country lists of %s, %s IPv4 and %s IPv6 networks."
+msgstr "Länderlisten vom %s, %s IPv4- und %s IPv6-Netze."
+
+msgid "No country lists yet. Select the allowed countries under Settings."
+msgstr "Noch keine Länderlisten. Bitte unter Einstellungen die erlaubten Länder auswählen."
+
+msgid "The stored lists do not match the selected countries. Please update the lists."
+msgstr "Die gespeicherten Listen passen nicht zur Länderauswahl. Bitte die Listen aktualisieren."
+
+msgid "Connection attempts since the last loading"
+msgstr "Verbindungsversuche seit dem letzten Laden"
+
+msgid "Packets"
+msgstr "Pakete"
+
+msgid "dropped"
+msgstr "verworfen"
+
+msgid "only counted"
+msgstr "nur gezählt"
+
+msgid "Switch off"
+msgstr "Ausschalten"
+
+msgid "Switch on"
+msgstr "Einschalten"
+
+msgid "Applied."
+msgstr "Übernommen."
+
+msgid "That did not work."
+msgstr "Das hat nicht geklappt."
+
+msgid "%s different sources in the last 24 hours. The 25 most frequent ones are shown."
+msgstr "%s verschiedene Absender in den letzten 24 Stunden. Angezeigt werden je die 25 häufigsten."
+
+msgid "Sources"
+msgstr "Absender"
+
+msgid "Address"
+msgstr "Adresse"
+
+msgid "Destination ports"
+msgstr "Zielports"
+
+msgid "Port"
+msgstr "Port"
+
+msgid "Usual service"
+msgstr "Üblicher Dienst"
+
+msgid "Switch the GeoBlocker off?"
+msgstr "GeoBlocker ausschalten?"
+
+msgid "Connections from all countries will reach the firewall again. The filter comes back by itself at the next reboot or weekly list update."
+msgstr "Danach erreichen Verbindungen aus allen Ländern wieder die Firewall. Beim nächsten Neustart oder der wöchentlichen Aktualisierung schaltet er sich von selbst wieder ein."
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Select at least one allowed country."
+msgstr "Mindestens ein erlaubtes Land auswählen."
+
+msgid "Please enter TCP ports as numbers or ranges, for example 113, 2000-2009."
+msgstr "TCP-Ports bitte als Zahlen oder Bereiche angeben, zum Beispiel 113, 2000-2009."
+
+msgid "Please enter UDP ports as numbers or ranges, for example 113, 2000-2009."
+msgstr "UDP-Ports bitte als Zahlen oder Bereiche angeben, zum Beispiel 113, 2000-2009."
+
+msgid "Loading…"
+msgstr "Lade …"
+
+msgid "Being applied, this takes up to a minute."
+msgstr "Wird übernommen, das dauert bis zu einer Minute."
+
+msgid "Update lists"
+msgstr "Listen aktualisieren"
+
+msgid "Save and apply"
+msgstr "Speichern und anwenden"
+
+msgid "automatic"
+msgstr "automatisch"
+
+msgid "Drop"
+msgstr "Verwerfen"
+
+msgid "Only count"
+msgstr "Nur zählen"
+
+msgid "IPv4 or IPv6"
+msgstr "IPv4 oder IPv6"
+
+msgid "IP address"
+msgstr "IP-Adresse"
+
+msgid "allowed country"
+msgstr "erlaubtes Land"
+
+msgid "not in an allowed country"
+msgstr "nicht in der Erlaubnisliste"
+
+msgid "Check"
+msgstr "Prüfen"
+
+msgid "Overview"
+msgstr "Übersicht"
+
+msgid "Check an address"
+msgstr "Adresse prüfen"
+
+msgid "Rejected"
+msgstr "Abgewiesene"
+
+msgid "Refresh"
+msgstr "Neu laden"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Other countries"
+msgstr "Andere Länder"
+
+msgid "With \"Only count\" you can try a change without locking anyone out."
+msgstr "Mit „Nur zählen“ lässt sich eine Änderung ausprobieren, ohne jemanden auszusperren."
+
+msgid "TCP ports open worldwide"
+msgstr "Weltweit offene TCP-Ports"
+
+msgid "Ports on the target device for which the country does not matter. They still have to be opened in the firewall."
+msgstr "Ports am Zielgerät, für die das Land egal ist. Freigegeben werden sie weiterhin in der Firewall."
+
+msgid "UDP ports open worldwide"
+msgstr "Weltweit offene UDP-Ports"
+
+msgid "Numbers and ranges, separated by commas."
+msgstr "Zahlen und Bereiche, durch Komma getrennt."
+
+msgid "Internet devices"
+msgstr "Internet-Schnittstellen"
+
+msgid "Devices the internet comes in on, separated by spaces. Empty: all devices of the firewall zone \"wan\"."
+msgstr "Schnittstellen, über die das Internet hereinkommt, durch Leerzeichen getrennt. Leer: alle der Firewall-Zone „wan“."
+
+msgid "Allowed countries"
+msgstr "Erlaubte Länder"
+
+msgid "New connections from the internet are only accepted from these countries. Outbound connections are not affected."
+msgstr "Neue Verbindungen aus dem Internet werden nur aus diesen Ländern angenommen. Abgehende Verbindungen sind nicht betroffen."
+
+msgid "IPsec only from these countries"
+msgstr "IPsec nur aus diesen Ländern"
+
+msgid "Without a selection the allowed countries apply to IPsec as well."
+msgstr "Ohne Auswahl gelten auch für IPsec die erlaubten Länder."
+
+msgid "GeoBlocker"
+msgstr "GeoBlocker"
+
+msgid "Filters new connections from the internet by country of origin before the firewall checks them."
+msgstr "Filtert neue Verbindungen aus dem Internet nach Herkunftsland, bevor die Firewall sie prüft."
+
+msgid "Grant access to the geoblock settings and status"
+msgstr "Zugriff auf Einstellungen und Zustand des GeoBlockers gewähren"

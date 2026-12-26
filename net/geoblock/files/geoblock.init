@@ -1,0 +1,8 @@
+#!/bin/sh /etc/rc.common
+# geoblock: builds the nftables table "inet geoblock" from the stored lists
+START=21
+STOP=89
+start() { /usr/sbin/geoblock load >/dev/null; }
+stop() { /usr/sbin/geoblock off >/dev/null; }
+reload() { start; }
+restart() { start; }

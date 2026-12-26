@@ -1,0 +1,7 @@
+{
+	"luci-app-geoblock": {
+		"description": "Grant access to the geoblock settings and status",
+		"read": { "ubus": { "geoblock": [ "status", "config", "top", "check" ] } },
+		"write": { "ubus": { "geoblock": [ "apply", "action" ] } }
+	}
+}

@@ -1,0 +1,35 @@
+#!/bin/sh
+# Background job of the LuCI page, only called by the rpcd plugin geoblock.uc:
+#   geoblock-web update|load         fetch the lists / rebuild the table
+#   geoblock-web apply update|load   take over /tmp/geoblock.conf.new; if loading
+#                                    fails, the old settings and lists come back
+CONF=/etc/geoblock/geoblock.conf
+DATA=/etc/geoblock/data
+NEW=/tmp/geoblock.conf.new
+OLD=/tmp/geoblock.old
+LOG=/var/run/geoblock-web.log
+STATE=/var/run/geoblock-web.state
+
+mkdir /var/run/geoblock-web.lock 2>/dev/null || exit 1
+trap 'rmdir /var/run/geoblock-web.lock' EXIT
+echo running > $STATE
+: > $LOG
+rc=1
+case "$1" in
+	update|load)
+		/usr/sbin/geoblock "$1" >> $LOG 2>&1; rc=$? ;;
+	apply)
+		rm -rf $OLD; mkdir -p $OLD
+		if cp -p $CONF $OLD/conf && mkdir -p $DATA && cp -pr $DATA $OLD/data && cat $NEW > $CONF; then
+			/usr/sbin/geoblock "$2" >> $LOG 2>&1; rc=$?
+			if [ $rc -ne 0 ]; then
+				cat $OLD/conf > $CONF
+				rm -f $DATA/*; cp -p $OLD/data/* $DATA/ 2>/dev/null
+				echo "The previous settings stay in force." >> $LOG
+			fi
+		else
+			echo "The settings could not be written." >> $LOG
+		fi
+		rm -rf $OLD $NEW ;;
+esac
+[ $rc -eq 0 ] && echo ok > $STATE || echo failed > $STATE

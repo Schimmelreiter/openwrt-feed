@@ -1,0 +1,39 @@
+/etc/geoblock/geoblock.conf - country filter for inbound connections
+====================================================================
+
+New connections from the internet are accepted only from the countries in
+COUNTRIES. Everything else is dropped before the firewall sees it. Outbound
+connections and their replies are never affected. geoblock is a filter in front
+of the firewall, it opens nothing: ports still have to be allowed there.
+
+Without countries the filter stays off. First setup: set COUNTRIES, then run
+"geoblock update". LuCI: Network -> GeoBlocker (package luci-app-geoblock).
+
+Settings
+  COUNTRIES        allowed countries, ISO 3166 codes in lower case ("de at ch")
+  IPSEC_COUNTRIES  stricter list for ESP, AH and IKE (udp 500/4500);
+                   empty: same as COUNTRIES
+  EXEMPT_TCP/UDP   ports open worldwide, as they arrive at the target device
+                   (after port forwarding), e.g. "113, 2000-2009"
+  WAN_DEVICES      devices the internet comes in on; empty: all devices of the
+                   firewall zone "wan". Mobile modems (qmi, mbim, ncm) are not
+                   found automatically, enter their device (e.g. wwan0) here.
+  MODE             block = drop, count = only count (for trying out)
+
+Always accepted: DHCP(v6) replies, IGMP, ICMPv6 except ping, link-local
+neighbours, and traffic decrypted from an IPsec tunnel (needs kmod-nft-xfrm).
+
+Commands
+  geoblock status | top [n] | check <IP> | update | load | off
+  "off" lasts until the next load, update or boot. For good:
+  /etc/init.d/geoblock disable, remove the line in /etc/crontabs/root,
+  then geoblock off.
+
+Technical
+  Own table "inet geoblock", hooks input and forward at priority -5. A reload of
+  the firewall leaves it alone. The lists come from ipdeny.com, are stored in
+  /etc/geoblock/data (works after a boot without internet) and are fetched
+  weekly by cron. If fetching fails, the previous lists stay in force.
+  Loading replaces the table in one step and resets the counters.
+  The mapping of addresses to countries is never exact (mobile roaming, VPN
+  services, recently moved address blocks).

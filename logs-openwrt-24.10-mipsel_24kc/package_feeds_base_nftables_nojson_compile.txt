@@ -1,1 +1,1 @@
-time: package/feeds/base/nftables/nojson/compile#0.25#0.51#0.79
+time: package/feeds/base/nftables/nojson/compile#0.26#0.61#0.76
